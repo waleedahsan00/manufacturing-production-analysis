@@ -1,0 +1,2381 @@
+quality_id,prod_id,defect_type,rejected_kg
+1,3,Pinholes,77
+2,5,Low optical density,29.1
+3,6,Scratches,40.7
+4,7,Scratches,38.6
+5,8,Poor adhesion,67
+6,14,Wrinkles,56.5
+7,15,Pinholes,90.7
+8,16,Coating streaks,49.2
+9,17,Poor adhesion,34.4
+10,21,Pinholes,43.6
+11,22,Coating streaks,47.1
+12,23,Poor adhesion,96.6
+13,24,Wrinkles,41.4
+14,25,Poor adhesion,78.6
+15,26,Scratches,89.1
+16,27,Low optical density,63.9
+17,29,Coating streaks,78.8
+18,32,Low optical density,18.1
+19,36,Coating streaks,32.7
+20,37,Poor adhesion,82.2
+21,38,Coating streaks,46.2
+22,39,Coating streaks,66.6
+23,41,Poor adhesion,39.7
+24,42,Poor adhesion,35.2
+25,44,Scratches,16.9
+26,46,Poor adhesion,54.6
+27,47,Low optical density,39
+28,49,Coating streaks,28.1
+29,50,Coating streaks,47.1
+30,55,Coating streaks,59.8
+31,59,Wrinkles,64.6
+32,61,Wrinkles,23.1
+33,62,Pinholes,52.5
+34,64,Poor adhesion,76.7
+35,67,Wrinkles,45.3
+36,68,Pinholes,36.7
+37,71,Low optical density,50.3
+38,73,Low optical density,85.5
+39,74,Coating streaks,65
+40,78,Pinholes,72
+41,86,Scratches,16.9
+42,87,Wrinkles,33.1
+43,88,Pinholes,93.5
+44,92,Poor adhesion,70.8
+45,94,Poor adhesion,67.7
+46,95,Coating streaks,99.4
+47,96,Poor adhesion,22.3
+48,98,Coating streaks,35.7
+49,100,Wrinkles,56.6
+50,103,Low optical density,40.5
+51,104,Wrinkles,19.6
+52,107,Low optical density,26.6
+53,108,Scratches,85.9
+54,109,Coating streaks,81.9
+55,110,Wrinkles,83.5
+56,111,Scratches,58.6
+57,113,Poor adhesion,80
+58,114,Scratches,108.5
+59,117,Low optical density,37.5
+60,118,Low optical density,80.1
+61,119,Scratches,75
+62,121,Poor adhesion,40.5
+63,122,Low optical density,72.8
+64,124,Scratches,65.1
+65,125,Wrinkles,50.7
+66,126,Scratches,19
+67,128,Poor adhesion,17.7
+68,130,Scratches,50.8
+69,132,Coating streaks,51.7
+70,133,Pinholes,37.5
+71,135,Wrinkles,29.3
+72,138,Poor adhesion,82.1
+73,139,Scratches,77.1
+74,140,Wrinkles,65.4
+75,143,Pinholes,74.7
+76,145,Poor adhesion,78.8
+77,146,Low optical density,17.9
+78,149,Pinholes,16.7
+79,150,Scratches,95.8
+80,152,Pinholes,60.3
+81,153,Poor adhesion,44.5
+82,155,Poor adhesion,41.2
+83,156,Low optical density,72
+84,157,Scratches,66.7
+85,158,Poor adhesion,19.9
+86,159,Poor adhesion,73.3
+87,161,Wrinkles,21.7
+88,166,Wrinkles,100.3
+89,167,Wrinkles,95.2
+90,168,Poor adhesion,77.9
+91,169,Scratches,78.3
+92,171,Scratches,52.1
+93,173,Poor adhesion,38
+94,174,Coating streaks,74.9
+95,175,Coating streaks,52.7
+96,177,Poor adhesion,29.9
+97,178,Low optical density,74.9
+98,179,Pinholes,33.2
+99,181,Wrinkles,92.8
+100,182,Wrinkles,99.2
+101,183,Poor adhesion,60.8
+102,185,Pinholes,90.9
+103,186,Low optical density,23
+104,187,Low optical density,62
+105,188,Wrinkles,35.2
+106,191,Pinholes,97.8
+107,194,Scratches,38.8
+108,196,Poor adhesion,78.6
+109,197,Scratches,47.1
+110,199,Low optical density,36.7
+111,200,Pinholes,79.3
+112,201,Low optical density,60.1
+113,207,Coating streaks,54.8
+114,208,Low optical density,52.3
+115,209,Low optical density,65.4
+116,210,Scratches,66.9
+117,213,Scratches,58.1
+118,217,Pinholes,63.3
+119,223,Coating streaks,32
+120,225,Coating streaks,80.2
+121,227,Low optical density,69.6
+122,229,Poor adhesion,61.3
+123,231,Coating streaks,24.5
+124,234,Poor adhesion,88.8
+125,235,Poor adhesion,30.9
+126,236,Scratches,68.7
+127,241,Scratches,83.2
+128,243,Low optical density,58.2
+129,244,Poor adhesion,67.4
+130,245,Poor adhesion,53.2
+131,246,Wrinkles,20
+132,247,Pinholes,24.3
+133,248,Low optical density,24.6
+134,250,Scratches,50.3
+135,252,Poor adhesion,71.8
+136,253,Pinholes,40.7
+137,254,Wrinkles,59.3
+138,257,Coating streaks,39.7
+139,258,Scratches,22
+140,261,Wrinkles,77
+141,263,Low optical density,31.6
+142,264,Scratches,66
+143,267,Coating streaks,33.1
+144,268,Scratches,62.4
+145,269,Pinholes,36.4
+146,270,Scratches,52.6
+147,273,Pinholes,89.2
+148,274,Wrinkles,53.9
+149,277,Low optical density,73.2
+150,278,Coating streaks,51.1
+151,281,Scratches,28.7
+152,283,Coating streaks,16.5
+153,284,Low optical density,55.4
+154,285,Low optical density,65
+155,286,Low optical density,72.8
+156,288,Poor adhesion,94.7
+157,289,Low optical density,45.5
+158,290,Scratches,18.3
+159,297,Poor adhesion,28.8
+160,299,Wrinkles,48.1
+161,300,Coating streaks,22.6
+162,302,Coating streaks,20.4
+163,304,Wrinkles,61
+164,305,Scratches,27.2
+165,308,Scratches,43.2
+166,309,Pinholes,83.8
+167,312,Low optical density,93.4
+168,313,Wrinkles,34.2
+169,314,Scratches,47
+170,319,Coating streaks,40.9
+171,320,Scratches,25
+172,321,Wrinkles,17.6
+173,322,Coating streaks,42.2
+174,323,Scratches,94.4
+175,324,Poor adhesion,79
+176,327,Wrinkles,52.5
+177,329,Wrinkles,70.8
+178,330,Wrinkles,57.1
+179,332,Pinholes,47.3
+180,333,Coating streaks,41.3
+181,334,Coating streaks,59.3
+182,335,Coating streaks,82.1
+183,339,Poor adhesion,83.2
+184,342,Wrinkles,81.2
+185,343,Wrinkles,86.5
+186,344,Scratches,79
+187,347,Low optical density,66.7
+188,348,Scratches,18
+189,350,Wrinkles,100.3
+190,351,Coating streaks,76.3
+191,353,Coating streaks,28.3
+192,354,Low optical density,94.8
+193,355,Scratches,81.1
+194,362,Pinholes,68.8
+195,363,Low optical density,90
+196,365,Low optical density,40.7
+197,367,Low optical density,52.2
+198,370,Poor adhesion,79.7
+199,371,Pinholes,78.4
+200,372,Low optical density,55.7
+201,373,Wrinkles,27.7
+202,376,Coating streaks,25.2
+203,378,Coating streaks,57.4
+204,381,Wrinkles,26.9
+205,382,Low optical density,88.3
+206,383,Coating streaks,70.8
+207,384,Wrinkles,90
+208,385,Low optical density,68.9
+209,386,Poor adhesion,60.6
+210,389,Low optical density,40.9
+211,390,Scratches,22.8
+212,391,Scratches,37.6
+213,392,Low optical density,51
+214,394,Scratches,24.5
+215,402,Low optical density,34
+216,405,Pinholes,68.1
+217,406,Low optical density,78.2
+218,408,Scratches,57.1
+219,409,Low optical density,18.2
+220,410,Low optical density,78.8
+221,414,Poor adhesion,28.8
+222,415,Low optical density,24.2
+223,416,Coating streaks,27.8
+224,417,Coating streaks,41.7
+225,419,Pinholes,37.8
+226,420,Wrinkles,32.7
+227,421,Coating streaks,66.2
+228,426,Poor adhesion,50
+229,427,Poor adhesion,58
+230,430,Wrinkles,60.1
+231,432,Scratches,100.7
+232,435,Pinholes,62.4
+233,436,Scratches,39.6
+234,439,Scratches,32.2
+235,441,Pinholes,69.1
+236,443,Scratches,26.7
+237,445,Wrinkles,114.7
+238,447,Low optical density,61.6
+239,451,Pinholes,35.7
+240,452,Poor adhesion,39.1
+241,453,Scratches,63.1
+242,454,Pinholes,60.9
+243,455,Coating streaks,80.5
+244,456,Wrinkles,57.4
+245,457,Poor adhesion,18.5
+246,459,Low optical density,85.3
+247,460,Low optical density,53
+248,464,Pinholes,79.4
+249,467,Wrinkles,83.9
+250,468,Wrinkles,31.8
+251,469,Pinholes,66.1
+252,470,Wrinkles,47.2
+253,471,Wrinkles,67.4
+254,472,Pinholes,54.3
+255,473,Wrinkles,86.5
+256,474,Pinholes,78.6
+257,475,Pinholes,25.1
+258,478,Scratches,48.3
+259,479,Low optical density,83.1
+260,480,Pinholes,39
+261,481,Coating streaks,110.6
+262,482,Pinholes,17.9
+263,485,Pinholes,52.6
+264,486,Coating streaks,32.2
+265,487,Scratches,73.7
+266,488,Low optical density,19.6
+267,490,Scratches,22.4
+268,491,Coating streaks,21.5
+269,492,Pinholes,51.1
+270,494,Coating streaks,57.8
+271,495,Low optical density,57.4
+272,496,Scratches,22.8
+273,497,Poor adhesion,55.7
+274,498,Pinholes,92.3
+275,500,Pinholes,69.5
+276,501,Poor adhesion,21.8
+277,502,Coating streaks,59
+278,506,Scratches,77.2
+279,509,Coating streaks,43.8
+280,510,Coating streaks,44
+281,511,Low optical density,31.1
+282,512,Pinholes,48.5
+283,513,Poor adhesion,40.2
+284,514,Coating streaks,58.4
+285,516,Low optical density,37.1
+286,518,Poor adhesion,56.1
+287,520,Coating streaks,65.5
+288,522,Scratches,66.5
+289,524,Low optical density,37.2
+290,528,Low optical density,91
+291,530,Wrinkles,18.4
+292,531,Low optical density,58.7
+293,532,Coating streaks,70.3
+294,534,Pinholes,27.5
+295,536,Scratches,63.5
+296,538,Wrinkles,20.1
+297,539,Wrinkles,27
+298,540,Pinholes,65.1
+299,543,Scratches,78.4
+300,544,Coating streaks,72.3
+301,545,Poor adhesion,87
+302,546,Pinholes,97.3
+303,548,Poor adhesion,49.2
+304,553,Low optical density,43.8
+305,554,Coating streaks,84.7
+306,555,Wrinkles,56.6
+307,557,Pinholes,59.9
+308,559,Coating streaks,70.1
+309,560,Poor adhesion,28.2
+310,562,Pinholes,90.3
+311,563,Pinholes,31.2
+312,564,Low optical density,80.5
+313,566,Scratches,37.1
+314,570,Wrinkles,85.6
+315,571,Poor adhesion,33.9
+316,574,Wrinkles,59
+317,576,Poor adhesion,72.9
+318,577,Scratches,91.9
+319,580,Poor adhesion,50.1
+320,583,Scratches,16.6
+321,585,Scratches,71.5
+322,586,Pinholes,57.2
+323,587,Pinholes,77.3
+324,588,Poor adhesion,28.2
+325,591,Scratches,82.7
+326,592,Poor adhesion,74.9
+327,594,Poor adhesion,88.8
+328,595,Coating streaks,84.3
+329,596,Wrinkles,36.4
+330,598,Low optical density,77.1
+331,599,Pinholes,20.4
+332,603,Low optical density,82.4
+333,604,Coating streaks,22
+334,605,Pinholes,98.7
+335,606,Pinholes,72.9
+336,610,Coating streaks,37.5
+337,611,Pinholes,78.3
+338,613,Low optical density,89.3
+339,615,Wrinkles,46.1
+340,618,Coating streaks,64.1
+341,619,Coating streaks,46
+342,621,Coating streaks,58.2
+343,623,Poor adhesion,26
+344,624,Pinholes,95.6
+345,625,Poor adhesion,64.3
+346,627,Wrinkles,67.7
+347,628,Pinholes,42.3
+348,629,Wrinkles,37.2
+349,631,Poor adhesion,66.7
+350,634,Scratches,37.8
+351,636,Low optical density,84.3
+352,638,Coating streaks,53.2
+353,639,Pinholes,77.4
+354,643,Wrinkles,86
+355,644,Scratches,53.4
+356,646,Poor adhesion,84.4
+357,648,Wrinkles,67.3
+358,649,Scratches,76.5
+359,650,Coating streaks,24.3
+360,651,Poor adhesion,88.6
+361,652,Pinholes,55.9
+362,658,Low optical density,83.7
+363,662,Scratches,75.1
+364,665,Pinholes,23.3
+365,666,Pinholes,29.7
+366,667,Pinholes,42.1
+367,669,Coating streaks,61.6
+368,670,Poor adhesion,58
+369,671,Coating streaks,75.6
+370,674,Coating streaks,62.7
+371,677,Pinholes,89.3
+372,678,Wrinkles,21.1
+373,681,Low optical density,22.8
+374,683,Low optical density,80.6
+375,689,Scratches,30.5
+376,690,Pinholes,80.7
+377,691,Coating streaks,70
+378,692,Wrinkles,74.1
+379,693,Pinholes,29.9
+380,694,Scratches,78.4
+381,697,Poor adhesion,39.7
+382,698,Scratches,58.6
+383,699,Scratches,57.6
+384,700,Scratches,28.6
+385,705,Scratches,34.2
+386,706,Wrinkles,72.3
+387,707,Coating streaks,40
+388,708,Pinholes,57.1
+389,709,Pinholes,49.5
+390,711,Low optical density,85
+391,712,Coating streaks,46
+392,713,Poor adhesion,14.4
+393,720,Pinholes,41.8
+394,725,Low optical density,27
+395,728,Low optical density,66.1
+396,729,Poor adhesion,34.2
+397,731,Wrinkles,69.9
+398,732,Coating streaks,58.8
+399,733,Coating streaks,81.7
+400,734,Coating streaks,17.9
+401,736,Poor adhesion,66.6
+402,741,Poor adhesion,39
+403,744,Scratches,34.8
+404,745,Wrinkles,77.8
+405,747,Low optical density,103
+406,748,Low optical density,96.3
+407,752,Pinholes,46.6
+408,753,Scratches,40.7
+409,755,Poor adhesion,44.1
+410,756,Low optical density,25
+411,757,Low optical density,21
+412,758,Scratches,51.8
+413,759,Low optical density,47.1
+414,760,Low optical density,77.4
+415,761,Low optical density,94.6
+416,762,Wrinkles,46.7
+417,763,Pinholes,29.2
+418,765,Coating streaks,55.4
+419,768,Scratches,56
+420,770,Coating streaks,54.3
+421,772,Low optical density,63.4
+422,773,Low optical density,27
+423,776,Poor adhesion,76.8
+424,777,Pinholes,24.1
+425,779,Low optical density,61.3
+426,780,Low optical density,31.4
+427,781,Wrinkles,40.9
+428,784,Coating streaks,91.1
+429,785,Coating streaks,77.1
+430,788,Coating streaks,70.5
+431,789,Pinholes,57.7
+432,791,Scratches,75.5
+433,792,Coating streaks,38.9
+434,794,Low optical density,24.3
+435,795,Wrinkles,68.6
+436,796,Low optical density,94.2
+437,797,Poor adhesion,18.5
+438,801,Scratches,40.4
+439,802,Coating streaks,91.5
+440,803,Wrinkles,79.1
+441,804,Scratches,59.3
+442,805,Pinholes,40.5
+443,807,Scratches,28.9
+444,808,Pinholes,80.7
+445,809,Pinholes,22.4
+446,817,Coating streaks,79.9
+447,823,Scratches,34.4
+448,824,Coating streaks,75.8
+449,825,Wrinkles,73.5
+450,827,Scratches,85.1
+451,830,Poor adhesion,18.8
+452,833,Coating streaks,67.1
+453,834,Pinholes,26.1
+454,835,Low optical density,76.4
+455,836,Low optical density,27.9
+456,840,Poor adhesion,69.3
+457,841,Wrinkles,85.1
+458,843,Low optical density,84.1
+459,846,Scratches,88.3
+460,847,Pinholes,43.4
+461,848,Coating streaks,44.3
+462,850,Poor adhesion,69
+463,851,Coating streaks,64
+464,852,Pinholes,72.4
+465,853,Scratches,70.6
+466,854,Poor adhesion,87.4
+467,856,Scratches,88.8
+468,857,Scratches,67.2
+469,859,Scratches,52.9
+470,860,Low optical density,63.3
+471,862,Pinholes,55.6
+472,865,Wrinkles,55.5
+473,868,Coating streaks,26
+474,871,Wrinkles,49.1
+475,872,Pinholes,27.2
+476,873,Scratches,42.7
+477,874,Scratches,30.8
+478,876,Coating streaks,57.5
+479,877,Coating streaks,95.9
+480,879,Pinholes,92.7
+481,880,Poor adhesion,80.8
+482,882,Coating streaks,30.1
+483,883,Scratches,60.1
+484,884,Scratches,68
+485,885,Poor adhesion,83.5
+486,887,Pinholes,72.4
+487,889,Low optical density,58.1
+488,891,Pinholes,101
+489,897,Wrinkles,47.3
+490,900,Wrinkles,82.1
+491,902,Low optical density,59.7
+492,904,Low optical density,84.9
+493,905,Wrinkles,75
+494,906,Pinholes,62.1
+495,907,Low optical density,60
+496,911,Poor adhesion,43.5
+497,917,Wrinkles,97.9
+498,918,Low optical density,72.8
+499,920,Pinholes,64.7
+500,921,Scratches,43.5
+501,922,Coating streaks,91.2
+502,923,Low optical density,91.2
+503,930,Poor adhesion,82.1
+504,933,Scratches,41.7
+505,935,Scratches,46.5
+506,938,Coating streaks,32.3
+507,942,Pinholes,37.9
+508,944,Scratches,54.4
+509,945,Low optical density,78
+510,947,Pinholes,34.4
+511,948,Coating streaks,96.5
+512,950,Poor adhesion,88.4
+513,951,Poor adhesion,30.1
+514,954,Wrinkles,66.2
+515,955,Scratches,39.1
+516,958,Low optical density,65.7
+517,959,Pinholes,80
+518,961,Pinholes,23.8
+519,964,Scratches,21.8
+520,966,Coating streaks,100.8
+521,967,Scratches,70.3
+522,971,Scratches,39.9
+523,973,Poor adhesion,82.9
+524,974,Wrinkles,77.2
+525,975,Poor adhesion,40.7
+526,976,Poor adhesion,41.6
+527,977,Low optical density,79.5
+528,978,Wrinkles,27.5
+529,979,Poor adhesion,17.9
+530,981,Coating streaks,76.9
+531,984,Scratches,56.8
+532,985,Low optical density,50.6
+533,986,Low optical density,40.6
+534,988,Pinholes,29.1
+535,989,Low optical density,63.3
+536,990,Scratches,41.5
+537,991,Scratches,57.5
+538,992,Wrinkles,14.3
+539,994,Wrinkles,70.2
+540,995,Wrinkles,29.6
+541,998,Wrinkles,49
+542,1000,Coating streaks,20.4
+543,1002,Coating streaks,83.8
+544,1004,Scratches,77.2
+545,1005,Coating streaks,93.3
+546,1007,Coating streaks,54.4
+547,1008,Poor adhesion,28.4
+548,1009,Scratches,72.1
+549,1011,Low optical density,52.6
+550,1016,Pinholes,37.4
+551,1018,Low optical density,102.5
+552,1019,Low optical density,90.5
+553,1022,Low optical density,49.9
+554,1026,Coating streaks,48.6
+555,1027,Poor adhesion,38.2
+556,1029,Coating streaks,93.1
+557,1030,Scratches,93.7
+558,1035,Poor adhesion,34.4
+559,1038,Scratches,71.1
+560,1039,Pinholes,68.2
+561,1041,Poor adhesion,30.4
+562,1042,Wrinkles,91
+563,1044,Wrinkles,76.9
+564,1047,Poor adhesion,85.7
+565,1051,Poor adhesion,51.5
+566,1054,Wrinkles,31.5
+567,1056,Wrinkles,49.8
+568,1057,Poor adhesion,77.3
+569,1061,Pinholes,77.7
+570,1062,Coating streaks,46.6
+571,1065,Scratches,31.7
+572,1066,Pinholes,63.5
+573,1069,Coating streaks,39.9
+574,1071,Low optical density,27
+575,1072,Scratches,93.6
+576,1074,Scratches,23.9
+577,1075,Poor adhesion,43.4
+578,1077,Low optical density,93.6
+579,1078,Coating streaks,42.1
+580,1080,Scratches,22.5
+581,1083,Wrinkles,100.9
+582,1085,Scratches,77
+583,1086,Low optical density,32.7
+584,1087,Pinholes,72.6
+585,1089,Scratches,15.4
+586,1090,Poor adhesion,84.4
+587,1091,Scratches,75.7
+588,1093,Scratches,89.6
+589,1098,Low optical density,88.2
+590,1101,Pinholes,24.5
+591,1105,Poor adhesion,29.1
+592,1106,Low optical density,18.5
+593,1107,Pinholes,80.3
+594,1108,Poor adhesion,77.8
+595,1110,Low optical density,72.3
+596,1111,Scratches,36.9
+597,1112,Scratches,53.9
+598,1113,Poor adhesion,32.7
+599,1114,Coating streaks,68.3
+600,1116,Pinholes,100.9
+601,1118,Wrinkles,47.3
+602,1121,Poor adhesion,60.8
+603,1124,Poor adhesion,20.1
+604,1127,Low optical density,36.1
+605,1128,Wrinkles,84
+606,1130,Coating streaks,32.8
+607,1132,Poor adhesion,40.8
+608,1133,Coating streaks,83.7
+609,1135,Coating streaks,62.3
+610,1136,Scratches,37.7
+611,1137,Poor adhesion,68.1
+612,1138,Pinholes,59.2
+613,1139,Poor adhesion,47.1
+614,1145,Wrinkles,47.8
+615,1146,Poor adhesion,87.4
+616,1148,Scratches,41.6
+617,1149,Scratches,58.7
+618,1153,Pinholes,28.7
+619,1155,Pinholes,79.9
+620,1156,Low optical density,43.4
+621,1157,Wrinkles,19.3
+622,1158,Wrinkles,15.6
+623,1159,Low optical density,53.1
+624,1161,Pinholes,41.3
+625,1164,Coating streaks,17.4
+626,1165,Coating streaks,77.7
+627,1166,Coating streaks,40.3
+628,1167,Scratches,89.2
+629,1169,Pinholes,53.8
+630,1170,Wrinkles,52.3
+631,1175,Low optical density,76.8
+632,1177,Scratches,48.5
+633,1184,Pinholes,67.3
+634,1185,Scratches,34
+635,1186,Coating streaks,71
+636,1187,Wrinkles,90.7
+637,1188,Coating streaks,44.8
+638,1190,Poor adhesion,46.2
+639,1191,Poor adhesion,45.8
+640,1193,Pinholes,63.3
+641,1195,Wrinkles,78
+642,1196,Poor adhesion,59.7
+643,1200,Wrinkles,47.7
+644,1202,Coating streaks,90.1
+645,1203,Low optical density,65.5
+646,1204,Scratches,28.2
+647,1206,Coating streaks,59.8
+648,1207,Wrinkles,35.9
+649,1211,Wrinkles,68.1
+650,1212,Low optical density,49.4
+651,1214,Wrinkles,62.4
+652,1215,Coating streaks,71.6
+653,1217,Scratches,79.9
+654,1218,Scratches,60.4
+655,1219,Poor adhesion,17.2
+656,1220,Scratches,56.1
+657,1223,Poor adhesion,14.5
+658,1225,Low optical density,44.3
+659,1226,Pinholes,31.3
+660,1227,Wrinkles,44.3
+661,1228,Wrinkles,81.7
+662,1230,Wrinkles,33.1
+663,1232,Low optical density,73.4
+664,1233,Wrinkles,39.1
+665,1236,Poor adhesion,57.4
+666,1237,Scratches,48.1
+667,1238,Low optical density,72.5
+668,1240,Low optical density,67.8
+669,1241,Wrinkles,34.2
+670,1242,Coating streaks,80.1
+671,1243,Scratches,24.3
+672,1246,Poor adhesion,94.8
+673,1248,Wrinkles,35.4
+674,1249,Coating streaks,62.4
+675,1250,Scratches,96.1
+676,1251,Poor adhesion,16.7
+677,1254,Poor adhesion,97.2
+678,1255,Wrinkles,63.8
+679,1256,Wrinkles,64.5
+680,1259,Wrinkles,86.1
+681,1261,Low optical density,16.7
+682,1263,Wrinkles,94
+683,1264,Scratches,94.6
+684,1266,Low optical density,40.8
+685,1269,Scratches,14.1
+686,1271,Pinholes,70.1
+687,1272,Coating streaks,59.8
+688,1274,Wrinkles,73.1
+689,1275,Low optical density,53.3
+690,1278,Coating streaks,46.3
+691,1282,Pinholes,23.6
+692,1283,Poor adhesion,33
+693,1286,Wrinkles,69.9
+694,1293,Coating streaks,24.8
+695,1294,Coating streaks,64.8
+696,1295,Pinholes,47
+697,1296,Poor adhesion,73.2
+698,1297,Low optical density,100
+699,1298,Coating streaks,83.5
+700,1299,Coating streaks,87.1
+701,1301,Pinholes,30.2
+702,1302,Wrinkles,57.7
+703,1303,Low optical density,37.2
+704,1306,Coating streaks,39.2
+705,1307,Coating streaks,22
+706,1308,Pinholes,35.9
+707,1309,Pinholes,45.5
+708,1310,Poor adhesion,73.6
+709,1312,Pinholes,88
+710,1314,Poor adhesion,34.7
+711,1316,Pinholes,62.4
+712,1321,Wrinkles,39.5
+713,1322,Low optical density,29.7
+714,1324,Pinholes,26.9
+715,1325,Coating streaks,43.3
+716,1326,Scratches,58.1
+717,1327,Wrinkles,14
+718,1329,Poor adhesion,82.2
+719,1331,Wrinkles,41.4
+720,1332,Wrinkles,27
+721,1333,Poor adhesion,78.7
+722,1335,Poor adhesion,38.4
+723,1338,Coating streaks,81.8
+724,1340,Pinholes,21.7
+725,1342,Wrinkles,99.5
+726,1343,Low optical density,50.2
+727,1345,Poor adhesion,30.6
+728,1346,Wrinkles,90.3
+729,1347,Pinholes,40.5
+730,1348,Poor adhesion,54.3
+731,1349,Low optical density,82.2
+732,1350,Poor adhesion,92.5
+733,1351,Poor adhesion,36
+734,1352,Pinholes,70.4
+735,1353,Coating streaks,57.2
+736,1355,Low optical density,51.8
+737,1356,Poor adhesion,24
+738,1357,Coating streaks,41.7
+739,1360,Scratches,70.1
+740,1361,Wrinkles,54.2
+741,1364,Coating streaks,30.3
+742,1366,Wrinkles,35.7
+743,1368,Poor adhesion,43
+744,1370,Coating streaks,37.3
+745,1374,Low optical density,20.7
+746,1375,Scratches,48.4
+747,1378,Low optical density,97.7
+748,1379,Coating streaks,93.8
+749,1380,Wrinkles,26.4
+750,1383,Coating streaks,79.2
+751,1385,Pinholes,28.3
+752,1386,Pinholes,66.2
+753,1387,Pinholes,18.2
+754,1390,Pinholes,52.7
+755,1393,Poor adhesion,44.2
+756,1394,Coating streaks,53.6
+757,1396,Pinholes,42.1
+758,1397,Coating streaks,67.8
+759,1400,Low optical density,91.8
+760,1403,Scratches,22
+761,1404,Poor adhesion,28.6
+762,1405,Wrinkles,90.1
+763,1407,Poor adhesion,49.2
+764,1410,Coating streaks,66.6
+765,1411,Pinholes,34.6
+766,1412,Wrinkles,12.9
+767,1413,Coating streaks,78.8
+768,1416,Pinholes,72.2
+769,1417,Pinholes,60.4
+770,1420,Wrinkles,48.8
+771,1421,Pinholes,41.8
+772,1422,Wrinkles,21.1
+773,1429,Low optical density,30.5
+774,1430,Scratches,20.8
+775,1431,Coating streaks,78.1
+776,1434,Coating streaks,83.8
+777,1435,Low optical density,48.8
+778,1437,Wrinkles,44.5
+779,1439,Coating streaks,19
+780,1440,Poor adhesion,82.8
+781,1442,Wrinkles,65
+782,1443,Wrinkles,24.4
+783,1445,Coating streaks,17
+784,1446,Wrinkles,43.3
+785,1447,Coating streaks,14.7
+786,1449,Low optical density,86.3
+787,1450,Wrinkles,26.1
+788,1451,Coating streaks,77.9
+789,1452,Low optical density,38.2
+790,1453,Wrinkles,33.4
+791,1454,Low optical density,50.2
+792,1458,Scratches,61.6
+793,1461,Coating streaks,44.6
+794,1462,Coating streaks,74.6
+795,1463,Coating streaks,31.3
+796,1464,Coating streaks,79.4
+797,1465,Poor adhesion,29.1
+798,1467,Pinholes,34.9
+799,1471,Coating streaks,86.3
+800,1472,Wrinkles,20.7
+801,1474,Coating streaks,27.5
+802,1475,Poor adhesion,87.8
+803,1477,Poor adhesion,66.3
+804,1478,Wrinkles,49
+805,1481,Low optical density,44.4
+806,1482,Pinholes,61
+807,1483,Coating streaks,43.4
+808,1485,Wrinkles,29.1
+809,1486,Wrinkles,55.1
+810,1487,Wrinkles,57.1
+811,1488,Pinholes,29.8
+812,1490,Scratches,43.2
+813,1491,Pinholes,65.8
+814,1492,Coating streaks,86.6
+815,1493,Wrinkles,24.3
+816,1494,Coating streaks,95.3
+817,1496,Wrinkles,72.9
+818,1498,Scratches,90.2
+819,1500,Scratches,34.1
+820,1503,Coating streaks,25.7
+821,1506,Poor adhesion,51.2
+822,1507,Wrinkles,31.6
+823,1508,Low optical density,18.7
+824,1511,Low optical density,73.2
+825,1512,Poor adhesion,46.9
+826,1515,Low optical density,22.6
+827,1517,Pinholes,83
+828,1518,Low optical density,71.1
+829,1519,Scratches,49.3
+830,1522,Poor adhesion,74.8
+831,1523,Poor adhesion,40.6
+832,1524,Pinholes,65.4
+833,1525,Poor adhesion,79.7
+834,1527,Poor adhesion,81.7
+835,1529,Coating streaks,86.6
+836,1531,Coating streaks,22.1
+837,1532,Wrinkles,46
+838,1533,Poor adhesion,52.8
+839,1534,Low optical density,63.9
+840,1536,Coating streaks,81.1
+841,1537,Poor adhesion,20.4
+842,1538,Scratches,52
+843,1540,Pinholes,29.2
+844,1542,Pinholes,47.4
+845,1543,Scratches,46.2
+846,1544,Pinholes,20.6
+847,1545,Poor adhesion,23.5
+848,1552,Wrinkles,61.5
+849,1553,Coating streaks,83.7
+850,1554,Scratches,73.5
+851,1555,Low optical density,27
+852,1557,Coating streaks,65.4
+853,1558,Coating streaks,34.3
+854,1560,Low optical density,47.7
+855,1568,Pinholes,65.8
+856,1570,Low optical density,87.6
+857,1571,Poor adhesion,89
+858,1572,Coating streaks,109.4
+859,1573,Coating streaks,21.2
+860,1574,Coating streaks,85.4
+861,1578,Low optical density,18.7
+862,1579,Pinholes,72.3
+863,1580,Wrinkles,47.1
+864,1582,Coating streaks,97.3
+865,1583,Poor adhesion,19.3
+866,1585,Wrinkles,58.2
+867,1586,Low optical density,50
+868,1587,Coating streaks,45.9
+869,1588,Coating streaks,47.8
+870,1590,Low optical density,50.3
+871,1592,Low optical density,82
+872,1595,Wrinkles,35.8
+873,1596,Pinholes,39.6
+874,1600,Wrinkles,52.8
+875,1601,Coating streaks,21.7
+876,1603,Low optical density,17.8
+877,1605,Wrinkles,99.8
+878,1606,Pinholes,44.8
+879,1608,Low optical density,84
+880,1609,Poor adhesion,95.7
+881,1610,Pinholes,84.8
+882,1613,Wrinkles,36.1
+883,1615,Pinholes,42.8
+884,1616,Poor adhesion,16.2
+885,1617,Pinholes,43.7
+886,1620,Coating streaks,52.1
+887,1621,Low optical density,32.7
+888,1623,Wrinkles,42
+889,1624,Wrinkles,78.5
+890,1625,Poor adhesion,34.2
+891,1626,Poor adhesion,23
+892,1627,Pinholes,22.7
+893,1628,Scratches,29.1
+894,1631,Scratches,86.4
+895,1633,Wrinkles,20.1
+896,1635,Wrinkles,97.2
+897,1638,Coating streaks,29.1
+898,1640,Low optical density,71.1
+899,1641,Coating streaks,85.3
+900,1643,Scratches,27.9
+901,1644,Poor adhesion,75.3
+902,1647,Scratches,32
+903,1649,Low optical density,23.6
+904,1651,Low optical density,38.5
+905,1652,Wrinkles,23.5
+906,1654,Poor adhesion,17.8
+907,1656,Low optical density,51.4
+908,1658,Coating streaks,90.9
+909,1659,Wrinkles,97.4
+910,1660,Poor adhesion,26.3
+911,1662,Coating streaks,89.2
+912,1664,Coating streaks,21.7
+913,1666,Pinholes,101.5
+914,1667,Low optical density,53.5
+915,1668,Scratches,25.4
+916,1669,Wrinkles,36.9
+917,1671,Poor adhesion,56.5
+918,1676,Low optical density,23.8
+919,1681,Poor adhesion,63.2
+920,1682,Pinholes,64.7
+921,1685,Coating streaks,38.3
+922,1686,Scratches,18.8
+923,1687,Coating streaks,75.5
+924,1689,Coating streaks,40
+925,1691,Low optical density,31.4
+926,1692,Poor adhesion,62
+927,1693,Coating streaks,77.6
+928,1694,Coating streaks,93.8
+929,1695,Poor adhesion,52.3
+930,1696,Wrinkles,36.8
+931,1699,Scratches,68.5
+932,1700,Poor adhesion,27.1
+933,1701,Coating streaks,75.4
+934,1703,Poor adhesion,25.7
+935,1705,Poor adhesion,39.5
+936,1706,Pinholes,52.6
+937,1707,Scratches,56.2
+938,1709,Poor adhesion,37.6
+939,1711,Coating streaks,76.3
+940,1713,Pinholes,22.5
+941,1716,Poor adhesion,26.1
+942,1718,Low optical density,36.9
+943,1721,Pinholes,29.9
+944,1723,Pinholes,13.9
+945,1725,Pinholes,54.3
+946,1727,Pinholes,93.5
+947,1731,Wrinkles,31.4
+948,1733,Low optical density,89.8
+949,1738,Pinholes,69.2
+950,1739,Coating streaks,18.7
+951,1741,Coating streaks,84.2
+952,1742,Pinholes,39.2
+953,1744,Pinholes,43.5
+954,1746,Pinholes,31.8
+955,1748,Pinholes,82
+956,1750,Pinholes,86.3
+957,1751,Wrinkles,74
+958,1752,Pinholes,33.9
+959,1753,Scratches,73.4
+960,1756,Pinholes,17.2
+961,1757,Pinholes,54.4
+962,1762,Scratches,76.9
+963,1763,Pinholes,74.1
+964,1765,Wrinkles,92
+965,1768,Pinholes,17
+966,1769,Poor adhesion,57.1
+967,1770,Wrinkles,45.3
+968,1771,Poor adhesion,72.3
+969,1772,Low optical density,37.8
+970,1773,Low optical density,95.5
+971,1774,Scratches,70.7
+972,1775,Coating streaks,91.5
+973,1779,Low optical density,71.6
+974,1782,Poor adhesion,29.9
+975,1783,Pinholes,84.6
+976,1784,Wrinkles,57.8
+977,1788,Low optical density,73.1
+978,1789,Poor adhesion,92.5
+979,1790,Poor adhesion,102
+980,1793,Pinholes,40.6
+981,1796,Pinholes,19.3
+982,1798,Wrinkles,18.9
+983,1799,Wrinkles,21.2
+984,1800,Scratches,55.8
+985,1805,Low optical density,23.2
+986,1806,Wrinkles,54.9
+987,1810,Low optical density,76.3
+988,1812,Low optical density,51.9
+989,1814,Low optical density,73.1
+990,1816,Pinholes,63.2
+991,1817,Scratches,83.9
+992,1818,Scratches,25.8
+993,1820,Coating streaks,25.6
+994,1822,Poor adhesion,38.7
+995,1828,Pinholes,50.3
+996,1831,Pinholes,66.8
+997,1832,Scratches,65.6
+998,1833,Scratches,80.1
+999,1834,Poor adhesion,61.9
+1000,1838,Wrinkles,89.1
+1001,1846,Pinholes,103
+1002,1847,Poor adhesion,51.5
+1003,1848,Pinholes,72.8
+1004,1850,Scratches,48.5
+1005,1853,Coating streaks,83.7
+1006,1854,Low optical density,65.2
+1007,1857,Scratches,34.1
+1008,1858,Scratches,88
+1009,1860,Scratches,99.9
+1010,1863,Wrinkles,34.2
+1011,1864,Poor adhesion,47.8
+1012,1866,Pinholes,61.5
+1013,1867,Pinholes,41.6
+1014,1869,Scratches,42.9
+1015,1870,Low optical density,60
+1016,1871,Scratches,51.8
+1017,1874,Scratches,83.9
+1018,1876,Coating streaks,37.5
+1019,1878,Coating streaks,28.6
+1020,1883,Pinholes,59.1
+1021,1887,Scratches,84.4
+1022,1888,Low optical density,39.6
+1023,1889,Pinholes,42.6
+1024,1891,Low optical density,53.1
+1025,1894,Pinholes,76.6
+1026,1896,Scratches,51.9
+1027,1899,Low optical density,82.3
+1028,1902,Pinholes,46.8
+1029,1903,Low optical density,55.9
+1030,1904,Coating streaks,74.2
+1031,1905,Coating streaks,81.8
+1032,1913,Low optical density,58.3
+1033,1916,Pinholes,45.2
+1034,1917,Pinholes,40.7
+1035,1918,Coating streaks,62.7
+1036,1919,Wrinkles,67.2
+1037,1923,Poor adhesion,29.4
+1038,1924,Low optical density,57.4
+1039,1925,Poor adhesion,80.9
+1040,1926,Wrinkles,79.5
+1041,1927,Pinholes,93.1
+1042,1928,Coating streaks,36.1
+1043,1930,Low optical density,45.7
+1044,1932,Scratches,60.5
+1045,1933,Pinholes,26.8
+1046,1935,Poor adhesion,62.9
+1047,1938,Pinholes,47.4
+1048,1939,Coating streaks,87.9
+1049,1940,Coating streaks,80.1
+1050,1941,Pinholes,50.3
+1051,1945,Poor adhesion,31.4
+1052,1946,Scratches,31.1
+1053,1947,Wrinkles,94.4
+1054,1949,Scratches,27.5
+1055,1950,Coating streaks,82.1
+1056,1951,Scratches,98.4
+1057,1952,Coating streaks,18.8
+1058,1953,Wrinkles,91.6
+1059,1954,Pinholes,96.8
+1060,1955,Wrinkles,54.8
+1061,1956,Poor adhesion,90.5
+1062,1959,Scratches,56.7
+1063,1960,Low optical density,48.6
+1064,1961,Wrinkles,50.8
+1065,1964,Scratches,53.9
+1066,1965,Poor adhesion,57.7
+1067,1966,Coating streaks,99.1
+1068,1967,Pinholes,42.4
+1069,1968,Coating streaks,49.4
+1070,1969,Scratches,88.4
+1071,1970,Pinholes,53
+1072,1972,Coating streaks,84
+1073,1974,Poor adhesion,26.9
+1074,1975,Pinholes,25.1
+1075,1978,Low optical density,20.4
+1076,1979,Scratches,33.5
+1077,1981,Low optical density,89.6
+1078,1984,Poor adhesion,88
+1079,1987,Pinholes,84.4
+1080,1988,Low optical density,19.5
+1081,1989,Low optical density,30.7
+1082,1992,Coating streaks,57.9
+1083,1993,Scratches,24.8
+1084,1996,Poor adhesion,81.3
+1085,1999,Low optical density,45.8
+1086,2002,Scratches,94.2
+1087,2003,Poor adhesion,103.9
+1088,2008,Low optical density,58.9
+1089,2016,Wrinkles,84
+1090,2018,Poor adhesion,23
+1091,2019,Wrinkles,49.3
+1092,2022,Pinholes,31.6
+1093,2026,Wrinkles,37.1
+1094,2027,Low optical density,97
+1095,2029,Pinholes,21.4
+1096,2030,Pinholes,83.4
+1097,2031,Wrinkles,27.7
+1098,2032,Poor adhesion,30.2
+1099,2033,Pinholes,40
+1100,2034,Scratches,86.2
+1101,2036,Low optical density,81.5
+1102,2037,Coating streaks,47.4
+1103,2042,Poor adhesion,51.2
+1104,2043,Pinholes,98.6
+1105,2044,Poor adhesion,57.3
+1106,2045,Coating streaks,28.7
+1107,2046,Low optical density,41.2
+1108,2047,Low optical density,28.5
+1109,2049,Poor adhesion,54.7
+1110,2052,Wrinkles,22.9
+1111,2053,Pinholes,34.6
+1112,2056,Poor adhesion,26
+1113,2060,Poor adhesion,33.3
+1114,2061,Scratches,26.3
+1115,2063,Low optical density,81.2
+1116,2064,Low optical density,69.1
+1117,2065,Wrinkles,20.7
+1118,2067,Poor adhesion,57.1
+1119,2068,Scratches,35.4
+1120,2069,Coating streaks,27.9
+1121,2074,Poor adhesion,64.1
+1122,2076,Coating streaks,60.7
+1123,2077,Pinholes,27.2
+1124,2079,Coating streaks,60.2
+1125,2082,Low optical density,38.9
+1126,2084,Coating streaks,29.9
+1127,2086,Pinholes,25.9
+1128,2087,Pinholes,45.4
+1129,2088,Wrinkles,63
+1130,2089,Wrinkles,33.6
+1131,2090,Poor adhesion,102.1
+1132,2091,Pinholes,21.6
+1133,2094,Wrinkles,54.1
+1134,2096,Pinholes,23.8
+1135,2098,Coating streaks,60.4
+1136,2099,Wrinkles,73.4
+1137,2104,Wrinkles,55.3
+1138,2107,Pinholes,78.1
+1139,2114,Pinholes,17.1
+1140,2115,Poor adhesion,69.8
+1141,2116,Scratches,80.4
+1142,2119,Scratches,20.1
+1143,2120,Low optical density,59.5
+1144,2121,Poor adhesion,76.5
+1145,2122,Scratches,25.6
+1146,2123,Scratches,23
+1147,2126,Wrinkles,71.4
+1148,2128,Coating streaks,82.8
+1149,2132,Low optical density,56.4
+1150,2133,Poor adhesion,16.4
+1151,2136,Pinholes,51.1
+1152,2137,Wrinkles,83.8
+1153,2138,Low optical density,80.1
+1154,2139,Coating streaks,26.7
+1155,2140,Pinholes,26.2
+1156,2141,Coating streaks,77.7
+1157,2144,Low optical density,37.5
+1158,2145,Pinholes,46.8
+1159,2147,Wrinkles,62.4
+1160,2149,Coating streaks,87.8
+1161,2150,Pinholes,69.6
+1162,2154,Coating streaks,66.9
+1163,2155,Poor adhesion,52.1
+1164,2157,Scratches,69.1
+1165,2160,Pinholes,39.9
+1166,2163,Poor adhesion,17.1
+1167,2166,Pinholes,48.2
+1168,2167,Pinholes,69.8
+1169,2168,Coating streaks,36.7
+1170,2170,Scratches,81.4
+1171,2171,Wrinkles,58.7
+1172,2175,Wrinkles,73.2
+1173,2180,Pinholes,22.8
+1174,2181,Poor adhesion,63.2
+1175,2182,Scratches,100.7
+1176,2183,Wrinkles,43.9
+1177,2187,Coating streaks,28.9
+1178,2189,Low optical density,19
+1179,2193,Poor adhesion,54.8
+1180,2194,Wrinkles,21.9
+1181,2195,Poor adhesion,71.9
+1182,2197,Poor adhesion,35
+1183,2198,Coating streaks,17.3
+1184,2199,Coating streaks,61.3
+1185,2200,Low optical density,33.7
+1186,2201,Coating streaks,29.2
+1187,2202,Low optical density,62.1
+1188,2205,Low optical density,67.1
+1189,2206,Wrinkles,37.3
+1190,2208,Wrinkles,73.4
+1191,2209,Scratches,83.7
+1192,2210,Scratches,27.8
+1193,2211,Poor adhesion,68.3
+1194,2213,Poor adhesion,68.6
+1195,2214,Low optical density,16.4
+1196,2215,Poor adhesion,83.4
+1197,2216,Coating streaks,54.4
+1198,2222,Scratches,26.4
+1199,2223,Wrinkles,21.8
+1200,2225,Wrinkles,81.6
+1201,2228,Poor adhesion,17.6
+1202,2231,Wrinkles,97.8
+1203,2234,Coating streaks,77.5
+1204,2235,Coating streaks,103.5
+1205,2237,Poor adhesion,73.9
+1206,2240,Low optical density,36.6
+1207,2241,Poor adhesion,76.4
+1208,2242,Poor adhesion,23.5
+1209,2245,Wrinkles,88
+1210,2246,Wrinkles,22.3
+1211,2247,Poor adhesion,22.7
+1212,2248,Wrinkles,45.3
+1213,2250,Scratches,57.3
+1214,2251,Low optical density,38.7
+1215,2252,Poor adhesion,19.3
+1216,2253,Pinholes,76.7
+1217,2254,Poor adhesion,50.9
+1218,2257,Poor adhesion,64.9
+1219,2259,Coating streaks,88.1
+1220,2260,Scratches,22.4
+1221,2262,Wrinkles,54.3
+1222,2263,Poor adhesion,84.6
+1223,2264,Pinholes,25.7
+1224,2265,Wrinkles,60.6
+1225,2266,Poor adhesion,28.7
+1226,2269,Scratches,52
+1227,2270,Wrinkles,38.7
+1228,2273,Poor adhesion,34.5
+1229,2275,Coating streaks,30.6
+1230,2276,Scratches,56.6
+1231,2283,Pinholes,81.5
+1232,2284,Wrinkles,50
+1233,2286,Low optical density,63.9
+1234,2292,Poor adhesion,43.9
+1235,2293,Scratches,64.8
+1236,2294,Wrinkles,32.3
+1237,2296,Low optical density,17.8
+1238,2297,Low optical density,62.5
+1239,2298,Scratches,19.6
+1240,2299,Pinholes,91.6
+1241,2300,Low optical density,59.5
+1242,2301,Poor adhesion,43.5
+1243,2302,Pinholes,98.9
+1244,2306,Coating streaks,50
+1245,2307,Wrinkles,101.6
+1246,2310,Coating streaks,81
+1247,2311,Pinholes,62.8
+1248,2313,Poor adhesion,45.7
+1249,2314,Wrinkles,17.7
+1250,2315,Scratches,54.7
+1251,2316,Wrinkles,53.8
+1252,2318,Low optical density,77.8
+1253,2320,Wrinkles,28.2
+1254,2324,Coating streaks,63.2
+1255,2326,Scratches,101
+1256,2327,Pinholes,83.6
+1257,2328,Wrinkles,53.4
+1258,2330,Scratches,80.7
+1259,2333,Wrinkles,93.3
+1260,2336,Scratches,35.5
+1261,2338,Coating streaks,35.6
+1262,2339,Pinholes,21.5
+1263,2340,Poor adhesion,75.6
+1264,2343,Scratches,43.9
+1265,2344,Wrinkles,49.5
+1266,2346,Pinholes,57.6
+1267,2348,Coating streaks,18.8
+1268,2349,Poor adhesion,56.9
+1269,2350,Pinholes,28.9
+1270,2351,Low optical density,51.5
+1271,2354,Wrinkles,91.6
+1272,2355,Wrinkles,77.7
+1273,2356,Coating streaks,22.5
+1274,2358,Poor adhesion,73.6
+1275,2362,Low optical density,78.3
+1276,2365,Wrinkles,21.4
+1277,2366,Low optical density,70.8
+1278,2369,Wrinkles,50.4
+1279,2370,Scratches,93.1
+1280,2371,Poor adhesion,79.4
+1281,2372,Scratches,43.3
+1282,2374,Low optical density,83.4
+1283,2376,Poor adhesion,37.6
+1284,2377,Scratches,91.7
+1285,2378,Pinholes,51.2
+1286,2379,Scratches,22
+1287,2382,Pinholes,75.5
+1288,2383,Scratches,25.7
+1289,2388,Coating streaks,49.2
+1290,2390,Coating streaks,33.5
+1291,2391,Scratches,68.6
+1292,2392,Scratches,51
+1293,2393,Low optical density,38.5
+1294,2394,Poor adhesion,17.5
+1295,2395,Poor adhesion,15.5
+1296,2398,Wrinkles,20.6
+1297,2399,Low optical density,47.4
+1298,2400,Scratches,31.1
+1299,2403,Pinholes,79
+1300,2405,Poor adhesion,76.2
+1301,2406,Low optical density,17.9
+1302,2407,Pinholes,33.9
+1303,2408,Low optical density,79.1
+1304,2409,Pinholes,34.2
+1305,2411,Pinholes,66.4
+1306,2412,Pinholes,32.7
+1307,2413,Scratches,64.3
+1308,2414,Wrinkles,91.3
+1309,2415,Scratches,71.9
+1310,2416,Pinholes,24.1
+1311,2417,Low optical density,50.1
+1312,2418,Coating streaks,34.9
+1313,2421,Pinholes,40.5
+1314,2424,Coating streaks,92.4
+1315,2425,Scratches,37.4
+1316,2431,Pinholes,72.5
+1317,2433,Low optical density,43.1
+1318,2434,Pinholes,93.4
+1319,2445,Low optical density,19
+1320,2446,Low optical density,72.5
+1321,2448,Pinholes,32.7
+1322,2452,Poor adhesion,44
+1323,2453,Wrinkles,72.1
+1324,2456,Coating streaks,25
+1325,2457,Pinholes,72.7
+1326,2458,Poor adhesion,34.2
+1327,2460,Scratches,57.8
+1328,2461,Low optical density,62.6
+1329,2462,Poor adhesion,59.1
+1330,2463,Pinholes,77.4
+1331,2466,Scratches,29.2
+1332,2469,Poor adhesion,35
+1333,2471,Poor adhesion,86.6
+1334,2473,Poor adhesion,31.8
+1335,2476,Pinholes,74.8
+1336,2477,Coating streaks,61.8
+1337,2478,Pinholes,49.2
+1338,2480,Poor adhesion,37.5
+1339,2485,Poor adhesion,41.5
+1340,2486,Pinholes,72.5
+1341,2487,Coating streaks,78.7
+1342,2488,Pinholes,54.8
+1343,2489,Pinholes,33.9
+1344,2490,Coating streaks,27.2
+1345,2493,Poor adhesion,60.9
+1346,2495,Wrinkles,53.8
+1347,2500,Wrinkles,59.7
+1348,2504,Poor adhesion,47.6
+1349,2507,Wrinkles,80.2
+1350,2509,Coating streaks,49
+1351,2511,Pinholes,47.6
+1352,2512,Wrinkles,66.3
+1353,2513,Wrinkles,96.8
+1354,2514,Coating streaks,74.2
+1355,2516,Scratches,67.4
+1356,2517,Poor adhesion,32
+1357,2519,Low optical density,61.4
+1358,2520,Wrinkles,77.1
+1359,2521,Poor adhesion,42.2
+1360,2524,Poor adhesion,22.5
+1361,2527,Wrinkles,28.6
+1362,2528,Poor adhesion,54.2
+1363,2530,Low optical density,44.6
+1364,2532,Pinholes,106
+1365,2533,Low optical density,58.9
+1366,2535,Pinholes,24
+1367,2536,Scratches,64.8
+1368,2538,Wrinkles,42.1
+1369,2540,Wrinkles,66.5
+1370,2543,Scratches,72.3
+1371,2544,Poor adhesion,97.7
+1372,2546,Coating streaks,79.4
+1373,2547,Coating streaks,71.4
+1374,2554,Pinholes,27
+1375,2555,Scratches,29.3
+1376,2558,Scratches,43.2
+1377,2560,Low optical density,94.3
+1378,2561,Pinholes,49.3
+1379,2563,Pinholes,26
+1380,2571,Scratches,93.5
+1381,2573,Coating streaks,29.8
+1382,2578,Scratches,20.5
+1383,2581,Wrinkles,77.4
+1384,2582,Low optical density,79.5
+1385,2584,Wrinkles,70.5
+1386,2585,Low optical density,43.2
+1387,2586,Low optical density,86.4
+1388,2587,Coating streaks,39.3
+1389,2588,Coating streaks,61.1
+1390,2589,Low optical density,91.6
+1391,2591,Low optical density,66.2
+1392,2593,Coating streaks,72.3
+1393,2594,Wrinkles,51
+1394,2595,Coating streaks,56.5
+1395,2599,Poor adhesion,43.4
+1396,2601,Low optical density,67.3
+1397,2602,Coating streaks,67.8
+1398,2603,Low optical density,48.4
+1399,2607,Low optical density,91.2
+1400,2608,Coating streaks,74.7
+1401,2609,Coating streaks,75.1
+1402,2610,Scratches,52.5
+1403,2612,Wrinkles,67.7
+1404,2615,Wrinkles,21.3
+1405,2617,Low optical density,91.6
+1406,2619,Poor adhesion,45.7
+1407,2620,Scratches,60.6
+1408,2621,Poor adhesion,89.2
+1409,2623,Poor adhesion,29.2
+1410,2628,Wrinkles,35.6
+1411,2630,Poor adhesion,27.3
+1412,2631,Pinholes,52.7
+1413,2633,Low optical density,30.5
+1414,2637,Coating streaks,68.1
+1415,2639,Scratches,61.5
+1416,2640,Scratches,90.6
+1417,2645,Scratches,40
+1418,2646,Poor adhesion,18.9
+1419,2647,Wrinkles,37.6
+1420,2649,Poor adhesion,26.9
+1421,2651,Wrinkles,62.3
+1422,2652,Low optical density,76.9
+1423,2653,Low optical density,90.7
+1424,2654,Scratches,69.5
+1425,2656,Pinholes,63.6
+1426,2659,Coating streaks,19.6
+1427,2661,Pinholes,57.3
+1428,2667,Scratches,87.9
+1429,2668,Low optical density,19.5
+1430,2669,Scratches,52.1
+1431,2670,Wrinkles,104.8
+1432,2671,Poor adhesion,65.3
+1433,2672,Coating streaks,40.4
+1434,2673,Scratches,96.4
+1435,2678,Pinholes,28.8
+1436,2679,Coating streaks,73.2
+1437,2680,Pinholes,78.2
+1438,2685,Wrinkles,30.2
+1439,2686,Pinholes,22.3
+1440,2687,Wrinkles,74.7
+1441,2689,Coating streaks,89.8
+1442,2690,Low optical density,24
+1443,2691,Low optical density,45
+1444,2695,Wrinkles,60.7
+1445,2696,Poor adhesion,75.2
+1446,2697,Scratches,53
+1447,2698,Pinholes,67.8
+1448,2702,Low optical density,62.6
+1449,2707,Scratches,24.7
+1450,2710,Low optical density,60.6
+1451,2713,Coating streaks,103
+1452,2714,Poor adhesion,75.3
+1453,2718,Pinholes,19.2
+1454,2720,Low optical density,66.6
+1455,2723,Pinholes,33.2
+1456,2724,Poor adhesion,35.4
+1457,2725,Scratches,72.7
+1458,2726,Coating streaks,76.8
+1459,2727,Coating streaks,93.7
+1460,2729,Wrinkles,63.4
+1461,2730,Pinholes,21.3
+1462,2731,Coating streaks,42.7
+1463,2732,Coating streaks,50.1
+1464,2733,Poor adhesion,69.7
+1465,2737,Wrinkles,83.1
+1466,2739,Scratches,62.6
+1467,2740,Wrinkles,42.4
+1468,2742,Low optical density,55.9
+1469,2743,Wrinkles,71.2
+1470,2745,Poor adhesion,19.6
+1471,2748,Scratches,28.7
+1472,2749,Poor adhesion,92.7
+1473,2751,Pinholes,68.2
+1474,2757,Poor adhesion,32.3
+1475,2759,Coating streaks,59
+1476,2762,Coating streaks,60.8
+1477,2767,Pinholes,42.9
+1478,2768,Pinholes,55.5
+1479,2769,Scratches,74.6
+1480,2770,Pinholes,33.9
+1481,2772,Low optical density,40.4
+1482,2773,Wrinkles,73.2
+1483,2775,Scratches,77.6
+1484,2776,Coating streaks,70.7
+1485,2778,Poor adhesion,20.8
+1486,2780,Low optical density,85.7
+1487,2783,Pinholes,34.1
+1488,2784,Scratches,86.6
+1489,2785,Poor adhesion,64.6
+1490,2787,Poor adhesion,59.1
+1491,2789,Pinholes,52.8
+1492,2790,Poor adhesion,19.5
+1493,2792,Coating streaks,35.6
+1494,2793,Scratches,46.7
+1495,2794,Low optical density,38.6
+1496,2798,Scratches,84.6
+1497,2799,Coating streaks,95.6
+1498,2800,Coating streaks,25.7
+1499,2801,Coating streaks,75.9
+1500,2802,Wrinkles,26.1
+1501,2804,Scratches,16.4
+1502,2806,Scratches,99.7
+1503,2807,Poor adhesion,86.2
+1504,2808,Scratches,66.1
+1505,2809,Wrinkles,24.5
+1506,2812,Low optical density,54.2
+1507,2814,Pinholes,102.7
+1508,2815,Scratches,63.9
+1509,2817,Pinholes,78.1
+1510,2818,Pinholes,62.9
+1511,2819,Low optical density,60.8
+1512,2820,Coating streaks,34.1
+1513,2821,Wrinkles,93.9
+1514,2823,Scratches,77.1
+1515,2824,Coating streaks,41.5
+1516,2825,Wrinkles,35.7
+1517,2826,Scratches,84.9
+1518,2827,Poor adhesion,79.8
+1519,2830,Coating streaks,28.9
+1520,2831,Low optical density,72.9
+1521,2834,Wrinkles,86.2
+1522,2835,Poor adhesion,32.3
+1523,2836,Low optical density,35.9
+1524,2838,Low optical density,70.5
+1525,2841,Wrinkles,32
+1526,2845,Scratches,52.7
+1527,2846,Pinholes,33.2
+1528,2852,Poor adhesion,33.7
+1529,2854,Coating streaks,60.7
+1530,2856,Wrinkles,55.9
+1531,2859,Scratches,59.5
+1532,2860,Low optical density,82.1
+1533,2862,Wrinkles,78.8
+1534,2866,Low optical density,81.5
+1535,2867,Poor adhesion,63
+1536,2868,Wrinkles,64.9
+1537,2869,Low optical density,21.1
+1538,2871,Coating streaks,59.3
+1539,2873,Poor adhesion,66.5
+1540,2874,Low optical density,43.2
+1541,2875,Wrinkles,65.1
+1542,2877,Scratches,73.1
+1543,2879,Wrinkles,62.3
+1544,2884,Low optical density,37.1
+1545,2885,Scratches,80.7
+1546,2891,Poor adhesion,43
+1547,2892,Poor adhesion,42.2
+1548,2894,Pinholes,43.4
+1549,2896,Scratches,26.8
+1550,2897,Scratches,76.1
+1551,2900,Pinholes,45.8
+1552,2902,Wrinkles,36.8
+1553,2903,Low optical density,80.1
+1554,2904,Pinholes,30.9
+1555,2906,Scratches,59.3
+1556,2907,Scratches,90.1
+1557,2908,Wrinkles,35.5
+1558,2910,Coating streaks,29.6
+1559,2911,Coating streaks,78.9
+1560,2912,Wrinkles,39.2
+1561,2915,Poor adhesion,66.2
+1562,2916,Scratches,17.9
+1563,2918,Pinholes,47
+1564,2919,Poor adhesion,25.4
+1565,2921,Poor adhesion,27.4
+1566,2922,Wrinkles,101.6
+1567,2924,Pinholes,21.9
+1568,2925,Coating streaks,56.7
+1569,2926,Poor adhesion,51.3
+1570,2927,Poor adhesion,71
+1571,2929,Pinholes,57
+1572,2930,Pinholes,21.4
+1573,2931,Poor adhesion,76.7
+1574,2932,Poor adhesion,41.3
+1575,2933,Scratches,14.3
+1576,2934,Pinholes,80.7
+1577,2937,Low optical density,21.1
+1578,2939,Scratches,16.7
+1579,2941,Pinholes,99.3
+1580,2944,Coating streaks,28.5
+1581,2947,Low optical density,38.9
+1582,2951,Poor adhesion,47.8
+1583,2952,Wrinkles,53.7
+1584,2953,Scratches,36.6
+1585,2954,Pinholes,81
+1586,2955,Poor adhesion,79.9
+1587,2956,Wrinkles,32.5
+1588,2957,Poor adhesion,63
+1589,2958,Low optical density,22.3
+1590,2960,Low optical density,72.8
+1591,2963,Low optical density,70.8
+1592,2965,Scratches,41.2
+1593,2966,Coating streaks,61
+1594,2967,Low optical density,38.5
+1595,2968,Low optical density,75.4
+1596,2969,Scratches,86.5
+1597,2970,Coating streaks,36.2
+1598,2972,Poor adhesion,58.1
+1599,2978,Coating streaks,65.5
+1600,2980,Scratches,73.6
+1601,2983,Low optical density,60.2
+1602,2984,Wrinkles,42.5
+1603,2985,Coating streaks,23.7
+1604,2987,Pinholes,38.1
+1605,2988,Scratches,30.6
+1606,2992,Scratches,62.7
+1607,2993,Scratches,54
+1608,2994,Scratches,73.8
+1609,2995,Coating streaks,89.2
+1610,2997,Coating streaks,68.2
+1611,2998,Low optical density,73.3
+1612,2999,Wrinkles,94.5
+1613,3000,Pinholes,76.7
+1614,3004,Poor adhesion,35.6
+1615,3009,Coating streaks,60.7
+1616,3010,Coating streaks,20.8
+1617,3011,Scratches,54.6
+1618,3012,Wrinkles,24.1
+1619,3013,Low optical density,84.7
+1620,3014,Pinholes,40.1
+1621,3015,Low optical density,17.9
+1622,3016,Poor adhesion,82.4
+1623,3018,Poor adhesion,58.4
+1624,3019,Poor adhesion,19.8
+1625,3025,Scratches,77
+1626,3028,Wrinkles,48
+1627,3030,Wrinkles,35.8
+1628,3031,Low optical density,91.9
+1629,3032,Scratches,57.2
+1630,3033,Pinholes,35
+1631,3037,Coating streaks,102
+1632,3038,Pinholes,41.8
+1633,3042,Wrinkles,66.9
+1634,3043,Scratches,17.5
+1635,3044,Pinholes,28.7
+1636,3045,Pinholes,36.6
+1637,3049,Wrinkles,37.5
+1638,3050,Pinholes,59.7
+1639,3051,Poor adhesion,61.5
+1640,3053,Scratches,48.1
+1641,3055,Low optical density,31.2
+1642,3057,Poor adhesion,26.2
+1643,3061,Scratches,64.7
+1644,3066,Poor adhesion,35.6
+1645,3068,Coating streaks,87.1
+1646,3069,Wrinkles,82.8
+1647,3070,Wrinkles,30.3
+1648,3072,Poor adhesion,44.7
+1649,3073,Poor adhesion,23.6
+1650,3074,Pinholes,28.1
+1651,3076,Wrinkles,67.4
+1652,3077,Scratches,63.2
+1653,3079,Scratches,52.1
+1654,3081,Scratches,18.2
+1655,3082,Low optical density,44
+1656,3083,Wrinkles,44.4
+1657,3084,Wrinkles,22.6
+1658,3086,Low optical density,42.9
+1659,3087,Low optical density,94.3
+1660,3090,Poor adhesion,29.5
+1661,3092,Low optical density,30.9
+1662,3093,Low optical density,44
+1663,3094,Coating streaks,29.9
+1664,3098,Pinholes,59
+1665,3099,Poor adhesion,62.2
+1666,3103,Low optical density,66.5
+1667,3104,Wrinkles,44.6
+1668,3105,Poor adhesion,90.4
+1669,3107,Poor adhesion,81
+1670,3116,Poor adhesion,18.9
+1671,3117,Wrinkles,38.9
+1672,3119,Pinholes,92.1
+1673,3120,Scratches,80.3
+1674,3128,Scratches,46.4
+1675,3130,Low optical density,62.4
+1676,3133,Low optical density,99.6
+1677,3135,Scratches,63.9
+1678,3137,Pinholes,28.3
+1679,3138,Coating streaks,37.9
+1680,3140,Scratches,23.1
+1681,3141,Coating streaks,80.9
+1682,3145,Poor adhesion,21.2
+1683,3146,Wrinkles,55
+1684,3147,Wrinkles,52.6
+1685,3148,Pinholes,62
+1686,3149,Wrinkles,41.8
+1687,3150,Low optical density,72.1
+1688,3151,Pinholes,21
+1689,3153,Pinholes,41.2
+1690,3154,Coating streaks,45.4
+1691,3155,Coating streaks,56.4
+1692,3156,Pinholes,94.9
+1693,3157,Pinholes,73.7
+1694,3159,Pinholes,41.3
+1695,3160,Wrinkles,33.2
+1696,3163,Coating streaks,65.4
+1697,3167,Scratches,63.5
+1698,3168,Wrinkles,73.4
+1699,3169,Low optical density,76.8
+1700,3170,Poor adhesion,16.6
+1701,3172,Wrinkles,80.6
+1702,3173,Coating streaks,23.7
+1703,3174,Scratches,84.9
+1704,3178,Scratches,28
+1705,3179,Coating streaks,61
+1706,3180,Coating streaks,96.1
+1707,3183,Scratches,83.3
+1708,3185,Wrinkles,39.4
+1709,3188,Scratches,33.6
+1710,3189,Poor adhesion,71.6
+1711,3190,Poor adhesion,89.2
+1712,3194,Pinholes,29
+1713,3195,Poor adhesion,89.4
+1714,3196,Coating streaks,53.8
+1715,3197,Poor adhesion,92
+1716,3198,Scratches,34.6
+1717,3203,Coating streaks,16.8
+1718,3204,Scratches,89.5
+1719,3205,Scratches,18.3
+1720,3206,Poor adhesion,81.4
+1721,3209,Poor adhesion,37.2
+1722,3211,Poor adhesion,25.4
+1723,3214,Pinholes,67.5
+1724,3217,Poor adhesion,111.2
+1725,3219,Poor adhesion,22.5
+1726,3221,Pinholes,82
+1727,3222,Wrinkles,56.9
+1728,3225,Pinholes,78.6
+1729,3227,Wrinkles,34.9
+1730,3228,Wrinkles,38.2
+1731,3230,Coating streaks,100.3
+1732,3231,Scratches,37.5
+1733,3232,Poor adhesion,74.4
+1734,3233,Coating streaks,26.7
+1735,3235,Low optical density,33.3
+1736,3236,Low optical density,22.4
+1737,3239,Low optical density,33.8
+1738,3241,Scratches,33.9
+1739,3243,Low optical density,55.5
+1740,3246,Scratches,73.5
+1741,3247,Coating streaks,66.5
+1742,3249,Wrinkles,55.2
+1743,3250,Coating streaks,50.3
+1744,3251,Scratches,45.2
+1745,3253,Coating streaks,90
+1746,3254,Poor adhesion,42.7
+1747,3256,Coating streaks,100.3
+1748,3257,Coating streaks,46.9
+1749,3258,Scratches,72.2
+1750,3259,Coating streaks,40
+1751,3260,Pinholes,35.8
+1752,3261,Poor adhesion,70.5
+1753,3265,Coating streaks,88.7
+1754,3266,Scratches,51
+1755,3268,Coating streaks,26.1
+1756,3270,Coating streaks,40.4
+1757,3272,Pinholes,34.9
+1758,3274,Low optical density,41.3
+1759,3276,Low optical density,34.4
+1760,3277,Scratches,19.2
+1761,3279,Poor adhesion,63.7
+1762,3280,Poor adhesion,27.5
+1763,3281,Wrinkles,42.4
+1764,3283,Low optical density,51.9
+1765,3285,Poor adhesion,27.7
+1766,3287,Poor adhesion,60.7
+1767,3288,Wrinkles,27.5
+1768,3289,Coating streaks,93.9
+1769,3293,Low optical density,27.2
+1770,3295,Low optical density,77.3
+1771,3297,Pinholes,76.2
+1772,3298,Pinholes,32.7
+1773,3299,Scratches,69.6
+1774,3302,Pinholes,43.4
+1775,3304,Low optical density,22.9
+1776,3305,Coating streaks,77.5
+1777,3306,Low optical density,37.7
+1778,3309,Pinholes,68.8
+1779,3310,Poor adhesion,70.3
+1780,3312,Poor adhesion,92.8
+1781,3313,Scratches,82.7
+1782,3315,Poor adhesion,50.5
+1783,3316,Wrinkles,58.6
+1784,3318,Poor adhesion,74.6
+1785,3319,Scratches,37.6
+1786,3320,Low optical density,32.7
+1787,3322,Coating streaks,24.8
+1788,3323,Low optical density,45.1
+1789,3326,Poor adhesion,46.8
+1790,3327,Scratches,31.3
+1791,3328,Wrinkles,80.2
+1792,3330,Low optical density,72.6
+1793,3331,Poor adhesion,18.5
+1794,3333,Wrinkles,76.5
+1795,3335,Poor adhesion,36.3
+1796,3336,Scratches,67.9
+1797,3339,Low optical density,21.6
+1798,3340,Poor adhesion,56
+1799,3342,Wrinkles,78.4
+1800,3343,Pinholes,84.7
+1801,3345,Coating streaks,69.6
+1802,3349,Pinholes,87.7
+1803,3351,Pinholes,19.4
+1804,3352,Wrinkles,20.7
+1805,3353,Scratches,91.3
+1806,3356,Poor adhesion,22.7
+1807,3357,Pinholes,42.8
+1808,3358,Coating streaks,68
+1809,3360,Pinholes,74
+1810,3361,Pinholes,93
+1811,3362,Poor adhesion,81.1
+1812,3363,Poor adhesion,107.8
+1813,3366,Scratches,37.9
+1814,3367,Pinholes,70.5
+1815,3368,Low optical density,36.5
+1816,3369,Low optical density,69.3
+1817,3371,Scratches,19.8
+1818,3373,Scratches,83
+1819,3375,Scratches,64.3
+1820,3376,Low optical density,58.4
+1821,3378,Low optical density,19.5
+1822,3379,Wrinkles,98.8
+1823,3380,Poor adhesion,25.9
+1824,3381,Coating streaks,46.3
+1825,3382,Pinholes,58.4
+1826,3385,Coating streaks,80
+1827,3386,Poor adhesion,23.2
+1828,3387,Coating streaks,19.5
+1829,3388,Poor adhesion,86.3
+1830,3389,Wrinkles,88
+1831,3390,Coating streaks,55.7
+1832,3391,Scratches,76.8
+1833,3392,Pinholes,30.2
+1834,3393,Poor adhesion,80.8
+1835,3394,Wrinkles,82.7
+1836,3395,Wrinkles,98
+1837,3396,Poor adhesion,37.8
+1838,3398,Pinholes,27.1
+1839,3399,Pinholes,90.9
+1840,3401,Low optical density,95
+1841,3402,Scratches,60.9
+1842,3403,Coating streaks,33.4
+1843,3405,Coating streaks,49
+1844,3407,Pinholes,50
+1845,3408,Wrinkles,36.1
+1846,3410,Wrinkles,69.2
+1847,3412,Coating streaks,70.2
+1848,3413,Pinholes,75.7
+1849,3416,Pinholes,66.4
+1850,3419,Wrinkles,23
+1851,3420,Coating streaks,70.7
+1852,3421,Pinholes,49.2
+1853,3422,Coating streaks,84.5
+1854,3424,Scratches,45.6
+1855,3427,Coating streaks,26.6
+1856,3428,Low optical density,62.3
+1857,3429,Coating streaks,75.7
+1858,3430,Scratches,66.6
+1859,3432,Poor adhesion,54.5
+1860,3435,Coating streaks,43.6
+1861,3441,Coating streaks,58.9
+1862,3445,Poor adhesion,93.2
+1863,3446,Pinholes,53.5
+1864,3447,Low optical density,58.7
+1865,3448,Pinholes,53.9
+1866,3451,Poor adhesion,81.8
+1867,3452,Pinholes,62
+1868,3453,Pinholes,23
+1869,3454,Pinholes,49.2
+1870,3456,Low optical density,82.8
+1871,3458,Low optical density,51.8
+1872,3463,Pinholes,31.3
+1873,3464,Poor adhesion,71.4
+1874,3466,Scratches,48.6
+1875,3467,Low optical density,34.9
+1876,3472,Scratches,91
+1877,3474,Pinholes,47
+1878,3475,Scratches,52.5
+1879,3481,Wrinkles,62.7
+1880,3483,Pinholes,44.8
+1881,3484,Low optical density,82.3
+1882,3485,Wrinkles,69.3
+1883,3486,Coating streaks,85.4
+1884,3487,Coating streaks,60.1
+1885,3488,Poor adhesion,42.7
+1886,3489,Low optical density,51.4
+1887,3492,Wrinkles,67.9
+1888,3495,Scratches,20.9
+1889,3496,Wrinkles,18
+1890,3498,Coating streaks,82.3
+1891,3499,Scratches,79.6
+1892,3500,Wrinkles,69.2
+1893,3501,Wrinkles,19
+1894,3503,Coating streaks,80.8
+1895,3504,Coating streaks,73.4
+1896,3506,Coating streaks,93.5
+1897,3507,Coating streaks,52.6
+1898,3508,Wrinkles,72.1
+1899,3509,Wrinkles,34.7
+1900,3511,Poor adhesion,63.3
+1901,3512,Coating streaks,73.4
+1902,3513,Coating streaks,75.1
+1903,3514,Coating streaks,64.3
+1904,3515,Poor adhesion,74.4
+1905,3516,Wrinkles,72.4
+1906,3517,Low optical density,97.4
+1907,3521,Coating streaks,83.2
+1908,3525,Wrinkles,66.7
+1909,3527,Scratches,57.8
+1910,3529,Wrinkles,65.4
+1911,3531,Wrinkles,21
+1912,3533,Pinholes,47
+1913,3535,Pinholes,59.2
+1914,3538,Pinholes,96.9
+1915,3539,Wrinkles,57.3
+1916,3541,Poor adhesion,48.2
+1917,3545,Wrinkles,58
+1918,3548,Low optical density,68.2
+1919,3551,Coating streaks,24.3
+1920,3553,Low optical density,81.5
+1921,3556,Coating streaks,45.5
+1922,3558,Coating streaks,28.8
+1923,3560,Wrinkles,19.7
+1924,3561,Pinholes,47.6
+1925,3562,Scratches,62.4
+1926,3563,Wrinkles,50.3
+1927,3566,Pinholes,57.1
+1928,3568,Coating streaks,55.6
+1929,3571,Coating streaks,22.2
+1930,3572,Pinholes,51.3
+1931,3574,Low optical density,45.2
+1932,3575,Pinholes,42
+1933,3577,Coating streaks,75.1
+1934,3580,Scratches,67.1
+1935,3582,Coating streaks,87.1
+1936,3585,Poor adhesion,37
+1937,3587,Poor adhesion,57.1
+1938,3588,Low optical density,46.4
+1939,3590,Low optical density,79.3
+1940,3591,Coating streaks,108.7
+1941,3593,Low optical density,87.4
+1942,3600,Pinholes,92
+1943,3603,Low optical density,37.4
+1944,3604,Pinholes,21.8
+1945,3605,Poor adhesion,98.1
+1946,3606,Pinholes,50.9
+1947,3607,Low optical density,20.8
+1948,3608,Coating streaks,71.2
+1949,3611,Coating streaks,85.9
+1950,3613,Poor adhesion,65.4
+1951,3614,Pinholes,59.6
+1952,3615,Scratches,35.6
+1953,3616,Wrinkles,35.1
+1954,3617,Low optical density,15.4
+1955,3619,Pinholes,45.1
+1956,3620,Low optical density,23.4
+1957,3623,Low optical density,18.2
+1958,3624,Wrinkles,97.7
+1959,3626,Wrinkles,18.5
+1960,3628,Low optical density,91
+1961,3629,Pinholes,19.6
+1962,3630,Poor adhesion,33.2
+1963,3631,Low optical density,55.2
+1964,3632,Wrinkles,49.7
+1965,3633,Coating streaks,74.6
+1966,3634,Wrinkles,25
+1967,3643,Poor adhesion,22.7
+1968,3644,Pinholes,27.2
+1969,3645,Pinholes,49.9
+1970,3646,Pinholes,23
+1971,3647,Low optical density,82.5
+1972,3650,Pinholes,89.3
+1973,3653,Pinholes,35.9
+1974,3656,Poor adhesion,22.2
+1975,3657,Poor adhesion,53.4
+1976,3658,Low optical density,79
+1977,3660,Low optical density,41.6
+1978,3661,Coating streaks,41.1
+1979,3662,Pinholes,23
+1980,3663,Scratches,26.4
+1981,3665,Scratches,94.4
+1982,3666,Scratches,61
+1983,3667,Pinholes,86.5
+1984,3669,Low optical density,14.2
+1985,3670,Low optical density,87.7
+1986,3674,Wrinkles,45.6
+1987,3675,Low optical density,45.8
+1988,3677,Wrinkles,48.1
+1989,3679,Coating streaks,71.3
+1990,3680,Coating streaks,36.4
+1991,3681,Low optical density,56.9
+1992,3684,Pinholes,76.6
+1993,3685,Wrinkles,56.2
+1994,3688,Poor adhesion,58.4
+1995,3689,Low optical density,73.1
+1996,3690,Coating streaks,67.1
+1997,3692,Pinholes,62
+1998,3696,Wrinkles,67.3
+1999,3703,Pinholes,46.8
+2000,3704,Low optical density,69.8
+2001,3706,Poor adhesion,17.2
+2002,3709,Coating streaks,21.8
+2003,3712,Wrinkles,72.9
+2004,3713,Low optical density,72.6
+2005,3715,Wrinkles,74.2
+2006,3716,Poor adhesion,51.3
+2007,3719,Scratches,43.3
+2008,3721,Wrinkles,93.2
+2009,3722,Pinholes,66.9
+2010,3723,Coating streaks,81.3
+2011,3724,Wrinkles,80.2
+2012,3725,Coating streaks,92.5
+2013,3726,Scratches,27.5
+2014,3730,Coating streaks,77.7
+2015,3731,Low optical density,25.7
+2016,3734,Scratches,22.2
+2017,3735,Coating streaks,35.4
+2018,3740,Poor adhesion,15.5
+2019,3741,Low optical density,52.2
+2020,3743,Poor adhesion,98.8
+2021,3745,Low optical density,53.4
+2022,3746,Scratches,23.7
+2023,3748,Scratches,52.2
+2024,3750,Scratches,61.4
+2025,3753,Scratches,26.3
+2026,3754,Wrinkles,82.5
+2027,3756,Pinholes,75.4
+2028,3758,Wrinkles,61.8
+2029,3759,Low optical density,61.6
+2030,3760,Scratches,52.9
+2031,3761,Low optical density,82.3
+2032,3762,Wrinkles,50
+2033,3763,Coating streaks,27.1
+2034,3765,Coating streaks,34.4
+2035,3766,Low optical density,79.7
+2036,3767,Scratches,79
+2037,3771,Wrinkles,26.3
+2038,3774,Scratches,70.9
+2039,3776,Poor adhesion,12.5
+2040,3777,Coating streaks,39.2
+2041,3778,Poor adhesion,64.1
+2042,3779,Poor adhesion,70.9
+2043,3781,Poor adhesion,91.6
+2044,3782,Poor adhesion,18.4
+2045,3786,Low optical density,20.3
+2046,3787,Pinholes,20.1
+2047,3789,Coating streaks,58.7
+2048,3792,Pinholes,106
+2049,3794,Wrinkles,51.6
+2050,3797,Wrinkles,52.9
+2051,3798,Wrinkles,56.9
+2052,3799,Poor adhesion,49.8
+2053,3800,Scratches,85.6
+2054,3801,Coating streaks,26.2
+2055,3802,Poor adhesion,43.7
+2056,3803,Wrinkles,33.8
+2057,3804,Scratches,72.6
+2058,3805,Coating streaks,44
+2059,3807,Low optical density,75.6
+2060,3808,Scratches,55
+2061,3812,Coating streaks,15
+2062,3814,Poor adhesion,41.4
+2063,3815,Low optical density,62
+2064,3816,Coating streaks,56.7
+2065,3818,Pinholes,60.9
+2066,3819,Wrinkles,50.4
+2067,3823,Poor adhesion,35.1
+2068,3824,Pinholes,64.3
+2069,3825,Pinholes,24
+2070,3827,Scratches,54.1
+2071,3829,Low optical density,89.8
+2072,3831,Coating streaks,58.9
+2073,3833,Poor adhesion,39
+2074,3835,Low optical density,27.9
+2075,3836,Low optical density,69.6
+2076,3838,Scratches,99.3
+2077,3840,Wrinkles,20
+2078,3843,Wrinkles,26.5
+2079,3845,Scratches,26.9
+2080,3847,Poor adhesion,33.2
+2081,3848,Pinholes,62.1
+2082,3849,Pinholes,37
+2083,3850,Low optical density,28.1
+2084,3851,Poor adhesion,56.6
+2085,3852,Pinholes,84.4
+2086,3853,Coating streaks,43.2
+2087,3854,Coating streaks,30.9
+2088,3855,Low optical density,23.1
+2089,3856,Wrinkles,41.9
+2090,3857,Poor adhesion,17.4
+2091,3860,Poor adhesion,36
+2092,3864,Coating streaks,28
+2093,3867,Pinholes,19.8
+2094,3868,Scratches,56.6
+2095,3870,Poor adhesion,66.3
+2096,3871,Scratches,19.6
+2097,3873,Poor adhesion,34.4
+2098,3875,Scratches,62.6
+2099,3877,Low optical density,17.5
+2100,3880,Poor adhesion,80.6
+2101,3881,Wrinkles,45.2
+2102,3885,Scratches,46.9
+2103,3889,Scratches,76.9
+2104,3890,Wrinkles,48.7
+2105,3893,Coating streaks,88.9
+2106,3899,Wrinkles,82.2
+2107,3900,Coating streaks,81.1
+2108,3901,Pinholes,58.1
+2109,3902,Low optical density,32.8
+2110,3903,Scratches,54.7
+2111,3907,Scratches,17
+2112,3909,Scratches,76.3
+2113,3910,Low optical density,81.5
+2114,3911,Low optical density,57.4
+2115,3912,Low optical density,50
+2116,3913,Low optical density,56.2
+2117,3914,Wrinkles,74.9
+2118,3915,Low optical density,105.2
+2119,3916,Poor adhesion,72
+2120,3917,Wrinkles,89.5
+2121,3919,Low optical density,50.9
+2122,3920,Scratches,79.5
+2123,3921,Coating streaks,22.1
+2124,3922,Scratches,31.2
+2125,3923,Scratches,21.2
+2126,3925,Pinholes,81.3
+2127,3926,Pinholes,50.5
+2128,3927,Scratches,99.2
+2129,3929,Wrinkles,18.8
+2130,3930,Poor adhesion,26
+2131,3931,Poor adhesion,66.9
+2132,3932,Scratches,85
+2133,3933,Wrinkles,58.1
+2134,3934,Wrinkles,67.1
+2135,3936,Pinholes,83.2
+2136,3937,Poor adhesion,18.5
+2137,3938,Low optical density,35.3
+2138,3939,Low optical density,67.8
+2139,3940,Wrinkles,77.8
+2140,3941,Low optical density,89.7
+2141,3942,Wrinkles,16.6
+2142,3944,Low optical density,79.5
+2143,3947,Coating streaks,59.9
+2144,3951,Scratches,49.5
+2145,3952,Coating streaks,21.7
+2146,3954,Low optical density,55.6
+2147,3955,Pinholes,16.7
+2148,3959,Coating streaks,69.6
+2149,3960,Scratches,64.8
+2150,3961,Coating streaks,91.9
+2151,3963,Coating streaks,109.2
+2152,3964,Wrinkles,53.6
+2153,3965,Low optical density,22.6
+2154,3966,Poor adhesion,70
+2155,3976,Wrinkles,23.1
+2156,3977,Low optical density,80.5
+2157,3978,Pinholes,86.1
+2158,3979,Poor adhesion,28.2
+2159,3980,Low optical density,50
+2160,3982,Poor adhesion,52.6
+2161,3983,Wrinkles,21.6
+2162,3984,Wrinkles,77.9
+2163,3988,Scratches,30.2
+2164,3990,Poor adhesion,54
+2165,3994,Low optical density,21.5
+2166,3995,Poor adhesion,23
+2167,3996,Low optical density,60.9
+2168,3997,Coating streaks,19.2
+2169,3999,Poor adhesion,92.7
+2170,4000,Scratches,55.4
+2171,4002,Wrinkles,67.6
+2172,4004,Poor adhesion,36.8
+2173,4007,Pinholes,28.2
+2174,4009,Scratches,94.9
+2175,4012,Coating streaks,67.2
+2176,4013,Low optical density,14.4
+2177,4018,Poor adhesion,38.1
+2178,4022,Wrinkles,52.1
+2179,4029,Low optical density,59.7
+2180,4030,Coating streaks,26.4
+2181,4031,Low optical density,25.6
+2182,4032,Pinholes,18.5
+2183,4034,Poor adhesion,75.8
+2184,4040,Low optical density,74.4
+2185,4041,Pinholes,75.1
+2186,4042,Wrinkles,53
+2187,4043,Low optical density,17
+2188,4044,Pinholes,49.9
+2189,4046,Coating streaks,85.1
+2190,4047,Wrinkles,34.4
+2191,4048,Low optical density,64
+2192,4049,Low optical density,73
+2193,4050,Pinholes,95.6
+2194,4053,Wrinkles,70.5
+2195,4058,Coating streaks,86.5
+2196,4059,Poor adhesion,66.6
+2197,4061,Wrinkles,32.4
+2198,4062,Wrinkles,86.3
+2199,4063,Low optical density,59.5
+2200,4064,Coating streaks,69.5
+2201,4066,Scratches,52.4
+2202,4071,Low optical density,108.6
+2203,4073,Coating streaks,46.9
+2204,4074,Pinholes,80.9
+2205,4075,Coating streaks,90.3
+2206,4076,Poor adhesion,15.1
+2207,4077,Wrinkles,54.3
+2208,4078,Pinholes,19
+2209,4079,Wrinkles,41.6
+2210,4080,Wrinkles,57.4
+2211,4082,Wrinkles,94.2
+2212,4083,Low optical density,51.6
+2213,4084,Scratches,83.9
+2214,4085,Wrinkles,66.5
+2215,4087,Low optical density,18.7
+2216,4090,Scratches,101.7
+2217,4092,Coating streaks,96
+2218,4095,Pinholes,27.3
+2219,4096,Pinholes,38
+2220,4097,Wrinkles,32.7
+2221,4098,Wrinkles,15.9
+2222,4100,Low optical density,66.7
+2223,4101,Pinholes,65.9
+2224,4102,Coating streaks,81.5
+2225,4103,Poor adhesion,49
+2226,4105,Scratches,43
+2227,4107,Coating streaks,105.4
+2228,4108,Scratches,89.8
+2229,4112,Poor adhesion,26.2
+2230,4113,Scratches,70.3
+2231,4114,Coating streaks,25.7
+2232,4116,Pinholes,58.9
+2233,4117,Coating streaks,36.6
+2234,4118,Wrinkles,26.3
+2235,4119,Wrinkles,57.3
+2236,4123,Poor adhesion,76.6
+2237,4128,Wrinkles,36.7
+2238,4132,Coating streaks,16.8
+2239,4135,Scratches,27
+2240,4137,Poor adhesion,79.4
+2241,4138,Pinholes,86.3
+2242,4140,Scratches,41.4
+2243,4142,Low optical density,59
+2244,4143,Scratches,97.3
+2245,4144,Scratches,29.4
+2246,4145,Poor adhesion,62.9
+2247,4146,Poor adhesion,91.7
+2248,4147,Low optical density,45.3
+2249,4149,Poor adhesion,47.3
+2250,4151,Low optical density,40.8
+2251,4152,Coating streaks,78.4
+2252,4153,Wrinkles,73.1
+2253,4154,Wrinkles,58.1
+2254,4157,Wrinkles,24.2
+2255,4158,Pinholes,26.8
+2256,4161,Pinholes,56.5
+2257,4162,Coating streaks,32.7
+2258,4170,Pinholes,88
+2259,4171,Low optical density,20.5
+2260,4173,Scratches,25.9
+2261,4179,Pinholes,53.9
+2262,4180,Wrinkles,84.5
+2263,4184,Poor adhesion,29.9
+2264,4186,Coating streaks,64
+2265,4191,Pinholes,32.1
+2266,4192,Pinholes,44.2
+2267,4193,Scratches,79.7
+2268,4195,Scratches,47.3
+2269,4197,Poor adhesion,21.1
+2270,4198,Low optical density,29.4
+2271,4201,Poor adhesion,63.7
+2272,4202,Coating streaks,41.4
+2273,4203,Scratches,53.8
+2274,4204,Scratches,94.9
+2275,4206,Scratches,78.5
+2276,4207,Scratches,28.2
+2277,4208,Coating streaks,64.1
+2278,4209,Coating streaks,75.2
+2279,4210,Wrinkles,70
+2280,4212,Coating streaks,27.6
+2281,4213,Pinholes,78.6
+2282,4216,Coating streaks,33
+2283,4218,Scratches,36.8
+2284,4219,Pinholes,27.7
+2285,4222,Pinholes,76.5
+2286,4223,Coating streaks,61.9
+2287,4225,Wrinkles,104.9
+2288,4227,Wrinkles,25.3
+2289,4231,Pinholes,65.6
+2290,4232,Scratches,29
+2291,4233,Pinholes,77.6
+2292,4235,Scratches,24.3
+2293,4236,Pinholes,19.1
+2294,4239,Wrinkles,54.5
+2295,4240,Coating streaks,62.2
+2296,4241,Wrinkles,84.8
+2297,4245,Coating streaks,85.7
+2298,4247,Pinholes,31.2
+2299,4248,Coating streaks,64.4
+2300,4249,Coating streaks,39.6
+2301,4251,Low optical density,68.8
+2302,4252,Coating streaks,52.9
+2303,4256,Pinholes,54.2
+2304,4257,Scratches,37.8
+2305,4258,Coating streaks,83.5
+2306,4260,Poor adhesion,74.8
+2307,4262,Low optical density,77.7
+2308,4265,Poor adhesion,32.8
+2309,4266,Low optical density,22.3
+2310,4267,Coating streaks,59.9
+2311,4268,Coating streaks,75.3
+2312,4269,Poor adhesion,53.5
+2313,4270,Poor adhesion,85
+2314,4272,Coating streaks,27.1
+2315,4274,Wrinkles,73.4
+2316,4277,Wrinkles,91.4
+2317,4278,Pinholes,74.3
+2318,4279,Poor adhesion,52.9
+2319,4283,Low optical density,33.2
+2320,4284,Coating streaks,93.4
+2321,4289,Low optical density,80.9
+2322,4290,Poor adhesion,32.8
+2323,4291,Pinholes,27
+2324,4295,Wrinkles,41.6
+2325,4296,Coating streaks,83.1
+2326,4297,Low optical density,48.3
+2327,4298,Scratches,21.6
+2328,4300,Coating streaks,78.4
+2329,4301,Wrinkles,78
+2330,4302,Scratches,68.6
+2331,4304,Pinholes,72.6
+2332,4305,Poor adhesion,95.5
+2333,4306,Pinholes,34.4
+2334,4309,Coating streaks,59
+2335,4311,Coating streaks,109.7
+2336,4312,Poor adhesion,82.1
+2337,4313,Scratches,53.1
+2338,4315,Poor adhesion,53.4
+2339,4316,Pinholes,70
+2340,4317,Scratches,19.6
+2341,4318,Low optical density,79
+2342,4320,Coating streaks,51.2
+2343,4324,Pinholes,42.8
+2344,4325,Pinholes,41.3
+2345,4326,Coating streaks,45.8
+2346,4330,Pinholes,71.3
+2347,4331,Poor adhesion,22
+2348,4333,Poor adhesion,28.1
+2349,4334,Poor adhesion,76.6
+2350,4336,Scratches,42.8
+2351,4338,Coating streaks,71.4
+2352,4341,Poor adhesion,60.2
+2353,4342,Low optical density,42
+2354,4343,Wrinkles,62.9
+2355,4344,Wrinkles,97.3
+2356,4345,Scratches,38
+2357,4346,Low optical density,49.5
+2358,4348,Wrinkles,39
+2359,4349,Coating streaks,17.9
+2360,4350,Wrinkles,85.6
+2361,4351,Low optical density,79
+2362,4353,Scratches,93.9
+2363,4354,Wrinkles,72.8
+2364,4357,Pinholes,44.8
+2365,4358,Scratches,50.4
+2366,4359,Coating streaks,76.7
+2367,4361,Scratches,18.1
+2368,4362,Low optical density,59
+2369,4363,Pinholes,59.8
+2370,4366,Poor adhesion,56.9
+2371,4367,Low optical density,73.9
+2372,4368,Poor adhesion,41.4
+2373,4371,Scratches,94.4
+2374,4372,Pinholes,17.1
+2375,4373,Wrinkles,51.7
+2376,4374,Low optical density,91.1
+2377,4375,Low optical density,36.8
+2378,4376,Wrinkles,48.3
+2379,4377,Scratches,35.9
+2380,4378,Pinholes,73.7

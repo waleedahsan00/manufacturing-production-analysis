@@ -1,0 +1,5 @@
+machine_id,machine_name,machine_type,ideal_rate_kg_per_hr
+1,K5000-A,Metallizer,520
+2,K5000-B,Metallizer,500
+3,K5000-C,Metallizer,480
+4,K5000-D,Metallizer,510
